@@ -1,8 +1,13 @@
 # About
 Shyll (pronounced shell) is a stack-based post-fix notation language written in C++.
 
-# Requirements (to build it yourself)
+# Setup
+## Requirements (to build it yourself)
 * Windows OS. This application is currently Windows-only.
 * Visual Studio 2019 with [Desktop development with C++](https://docs.microsoft.com/en-us/cpp/build/vscpp-step-0-installation?view=vs-2019) support installed (for compiling the application).
 * CMake installed and on PATH (for compiling [raylib](https://github.com/raysan5/raylib). Used as the graphics library for shyll).
 * Git (for installing [raylib](https://github.com/raysan5/raylib) as a submodule).
+
+## Building it yourself
+1. Clone or download.
+2. Compile solution file shyll.sln; It might error on the first compilation, just compile again.
