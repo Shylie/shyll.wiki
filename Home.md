@@ -10,4 +10,4 @@ Shyll (pronounced shell) is a stack-based post-fix notation language written in 
 
 ## Building it yourself
 1. Clone or download.
-2. Compile solution file shyll.sln; It might error on the first compilation, just compile again.
+2. Compile solution file shyll.sln; It might error on the first compilation due to CMake trying to make a symbolic link without permission. If this happens, just compile again.
