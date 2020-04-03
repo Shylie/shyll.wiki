@@ -68,7 +68,7 @@ loop
 * `0 10 i.. do <code> loop` doesn't loop. high value first, running `<code>` no times.
 * `10 5 i.. do <code> loop` loops from i=5 to i=9, running `<code>` 5 times.
 ***
-## Functions & While-Loop
+## Functions, If-Else-EndIf & While-Loop
 More cool stuff, like recursion.
 ## While-Loop
 Loops while a statement grouping results in true on the top of the stack.
@@ -94,3 +94,14 @@ Calls a function.
 @ followed by a valid identifier. Make sure to actually define it though!
 * `@foo`
 * `@bar`
+
+## If-Else-EndIf
+Conditionally runs code.
+
+bool value on stack; if;
+`<code>`
+else
+`<code>`
+endif
+
+* `<val> if "value is true" else "value is false" endif println`
