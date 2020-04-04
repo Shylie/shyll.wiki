@@ -79,3 +79,19 @@ Adds the top value on the stack to the tracelog along with a trailing newline. D
 Prints the tracelog. Does not touch the stack.
 ## cleartracelog
 Clears the tracelog. Does not touch the stack.
+# Raylib-only version operators
+## @initwindow
+Initializes raylib window. Pops three values: title (string), height (long), width (long).
+* `200 400 "test window" @initwindow` initializes a window titled "test window" with a width of 200 and a height of 400.
+## @windowshouldclose
+Pushes a boolean to the stack representing whether the window should close (the user has closed the window).
+## @closewindow
+Closes the window.
+## @showcursor
+Shows the cursor.
+`@showcursor`
+## @hidecursor
+Hides the cursor.
+## @clearbackground
+Pops RGBA (0-255 long) values off the stack and clears the background.
+* `200 150 100 255 @clearbackground` clears the background with a color of 200 red, 150 green, 100 blue, and 255 alpha.
