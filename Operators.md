@@ -122,7 +122,7 @@ Pushes a long to the stack. Gets the latest key pressed.
 * `@getkeypressed @key_a eq if "last key pressed was a" else "last key pressed was not a" endif println`
 ## @setexitkey
 Pops a long from the stack. Sets the key that closes the program. Escape by default.
-# `@key_a @setexitkey` makes the a key close the program.
+* `@key_a @setexitkey` makes the a key close the program.
 ## @ismousebuttonpressed
 Pops a long from the stack and pushes a boolean to the stack. Pushes true if the mouse button was pressed but not held (first frame it is pressed).
 * `@mouse_left @ismousebuttonpressed` pushes true if left mouse button was pressed.
