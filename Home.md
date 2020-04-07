@@ -4,7 +4,7 @@ Shyll (pronounced shell) is a stack-based post-fix notation language written in 
 # Setup
 ## Requirements
 * Windows OS. This application is currently Windows-only.
-* Download from [here](https://github.com/Shylie/shyll/releases).
+* Download from [here](https://github.com/Shylie/shyll/releases). Might not have the latest features.
 ## Requirements (to build it yourself)
 * Windows OS. This application is currently Windows-only.
 * Visual Studio 2019 with [desktop development with C++](https://docs.microsoft.com/en-us/cpp/build/vscpp-step-0-installation?view=vs-2019) support installed (for compiling the application).
