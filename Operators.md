@@ -15,7 +15,7 @@ Pops the top two values on the stack and pushes their quotient to the stack (mul
 ## div
 Pops the top two values on the stack and pushes their quotient to the stack (divides them).
 * `6 3 div` leaves `2` on the stack.
-## exp
+## exp (since [6c345a9](https://github.com/Shylie/shyll/commit/6c345a9867c24bf9f0a57b3be1e176205554c51a))
 Pops the top two values on the stack and pushes the second popped number raised to the power of the first.
 * `3.0 2.0 exp` leaves `9.0` on the stack.
 * `4.0 0.5 exp` leaves `2.0` on the stack.
