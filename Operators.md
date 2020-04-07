@@ -15,6 +15,10 @@ Pops the top two values on the stack and pushes their quotient to the stack (mul
 ## div
 Pops the top two values on the stack and pushes their quotient to the stack (divides them).
 * `6 3 div` leaves `2` on the stack.
+## exp
+Pops the top two values on the stack and pushes the second popped number raised to the power of the first.
+* `3.0 2.0 exp` leaves `9.0` on the stack.
+* `4.0 0.5 exp` leaves `2.0` on the stack.
 ## lt
 Pops the top two values on the stack and pushes true if the second value popped is less than the first, otherwise false.
 * `4 2 lt` leaves `false` on the stack.
