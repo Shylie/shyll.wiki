@@ -175,4 +175,9 @@ Same as `@drawellipse` but only draws the outline.
 Pops RGBA values (0-255 longs), width, height, and XY position (longs). XY position denotes the top left of the rectangle.
 * `10 15 20 25 200 150 100 255 @drawrectangle` draws a #c89664ff (200, 150, 100, 255) rectangle 20 wide and 25 high with the top left corner at (10, 15).
 ## @drawrectanglelines
-Same as `@drawrectangle` but only draws the outline. 
+Same as `@drawrectangle` but only draws the outline.
+## @drawtriangle (since [4e02b8b](https://github.com/Shylie/shyll/commit/4e02b8b66976462d0119236084c104b85f1a8af6))
+Pops RGBA values (0-255 longs) and 3 XY positions (longs).
+* `20 30 50 60 80 15 200 150 100 255 @drawtrirangle` draws a #c89664ff (200, 150, 100, 255) triangle with vertices (20, 30), (50, 60), and (80, 15).
+## @drawtrianglelines (since [4e02b8b](https://github.com/Shylie/shyll/commit/4e02b8b66976462d0119236084c104b85f1a8af6))
+Same as `@drawtriangle` but only draws the outline.
